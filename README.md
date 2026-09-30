@@ -1,75 +1,182 @@
-# React + TypeScript + Vite
+# LearnAble 🎓
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**AI-Powered Inclusive Learning Platform**
 
-Currently, two official plugins are available:
+LearnAble is an inclusive learning platform designed to make digital education more accessible, collaborative, and personalized for students and teachers.
+It combines AI assistance, accessible learning tools, peer-to-peer resource sharing, teacher moderation, interactive quizzes, and academic doubt support in one platform.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Live Demo
 
-## React Compiler
+**[Open LearnAble](https://learn-able-topaz.vercel.app/)**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+> The source code repository is private. The deployed application is publicly accessible.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## ✨ Key Features
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### 👨‍🎓 Student Features
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+* Student and teacher authentication
+* Personalized student dashboard
+* Study material browsing and downloads
+* Student-to-student resource sharing
+* Teacher-approved community materials
+* AI-powered learning assistant
+* Interactive quizzes
+* Quiz attempt monitoring
+* Test monitoring with violation tracking
+* Academic doubt submission
+* Teacher responses to submitted doubts
+* Accessibility-focused learning experience
+* Dyslexia-friendly learning support
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### 👩‍🏫 Teacher Features
 
+* Teacher dashboard
+* Upload and manage study materials
+* Review student-submitted materials
+* Approve, reject, or request improvements
+* Answer student doubts
+* Manage uploaded resources
+* Ownership-based deletion of uploaded materials
+
+### 🤖 AI & Accessibility
+
+* AI-powered academic assistance
+* AI integration through a Supabase Edge Function
+* Accessibility-focused interface
+* Support for inclusive digital learning
+* Structured learning resources and interactive assessments
+
+---
+
+## 🛠️ Tech Stack
+
+**Frontend**
+
+* React
+* TypeScript
+* Vite
+* Tailwind CSS
+* React Router
+* Lucide React
+
+**Backend & Database**
+
+* Supabase
+* PostgreSQL
+* Supabase Authentication
+* Supabase Storage
+* Supabase Edge Functions
+
+**AI**
+
+* Google Gemini API
+
+**Deployment**
+
+* Vercel
+
+---
+
+## 🏗️ Architecture
+
+```text
+LearnAble Frontend (React + TypeScript)
+        │
+        ├── Supabase Authentication
+        ├── Supabase Database (PostgreSQL)
+        ├── Supabase Storage
+        │
+        └── Supabase Edge Function
+                  │
+                  └── Google Gemini API
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## 🔐 Security & Access Control
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+LearnAble implements role-based access and ownership-based permissions.
 
-```
+* Separate student and teacher roles
+* Authenticated access to application features
+* Students can manage their own uploaded resources
+* Teachers can review student submissions
+* Only resource owners can delete their uploads
+* Private Supabase storage for study materials
+* AI API credentials are kept server-side rather than exposed in the frontend
+
+---
+
+## 📚 Core Modules
+
+| Module            | Purpose                                |
+| ----------------- | -------------------------------------- |
+| Authentication    | Student and teacher login              |
+| Student Dashboard | Personalized learning workspace        |
+| Study Materials   | Access approved learning resources     |
+| Student Community | Share and discover peer resources      |
+| AI Assistant      | AI-powered academic support            |
+| Quizzes           | Interactive assessments                |
+| Teacher Dashboard | Resource and doubt management          |
+| Doubts            | Student-teacher academic communication |
+| Accessibility     | Inclusive learning experience          |
+
+---
+
+## 🎯 Problem Statement
+
+Many students face barriers when using conventional digital learning platforms, including limited accessibility, fragmented study resources, lack of personalized assistance, and difficulty getting academic support.
+
+LearnAble brings these capabilities together into a single platform with separate workflows for students and teachers.
+
+---
+
+## 💡 Design Focus
+
+LearnAble is designed around **inclusive and collaborative learning**, rather than functioning only as a content-delivery platform.
+
+The platform combines:
+
+* AI-assisted learning
+* Peer-to-peer knowledge sharing
+* Teacher moderation
+* Interactive assessments
+* Academic doubt resolution
+* Accessibility-oriented features
+
+This creates a more structured learning ecosystem for both students and educators.
+
+---
+
+## 👩‍💻 Developer
+
+**Anushka Singh**
+
+B.Tech Computer Science & Engineering
+
+Built as a full-stack academic project focused on AI-assisted and inclusive education.
+
+---
+
+## 📌 Project Status
+
+**Deployed and functional**
+
+* Frontend: React + TypeScript
+* Backend: Supabase
+* AI: Google Gemini via Supabase Edge Function
+* Deployment: Vercel
+* Source repository: Private
+
+[🚀 Open LearnAble](https://learn-able-topaz.vercel.app/)
+
+---
+
+## 🔒 Source Code
+
+The source repository is private.
+
+The live application is publicly available for demonstration and evaluation through the Live Demo link above.
