@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+/* Accessibility Classes */
+:root {
+  --base-font-size: 16px;
+}
+
+html.text-size-small {
+  font-size: 14px;
+}
+
+html.text-size-medium {
+  font-size: 16px;
+}
+
+html.text-size-large {
+  font-size: 18px;
+}
+
+html.dyslexia-mode body,
+html.dyslexia-mode button,
+html.dyslexia-mode input,
+html.dyslexia-mode textarea,
+html.dyslexia-mode select {
+  font-family: 'Comic Sans MS', 'OpenDyslexic', 'Trebuchet MS', sans-serif !important;
+  letter-spacing: 0.05em !important;
+  word-spacing: 0.12em !important;
+}
+
+html.line-spacing-relaxed body {
+  line-height: 1.8 !important;
+}
+
+html.line-spacing-loose body {
+  line-height: 2.1 !important;
+}
+
+html.high-contrast-mode {
+  --tw-border-opacity: 1;
+}
+
+html.high-contrast-mode body {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+html.high-contrast-mode .bg-slate-950 {
+  background-color: #000000 !important;
+}
+
+html.high-contrast-mode .bg-slate-900 {
+  background-color: #080c14 !important;
+  border-color: rgba(255, 255, 255, 0.4) !important;
+}
+
+html.high-contrast-mode .bg-slate-800 {
+  background-color: #121824 !important;
+  border-color: rgba(255, 255, 255, 0.5) !important;
+}
+
+html.high-contrast-mode .border-white\/10 {
+  border-color: rgba(255, 255, 255, 0.35) !important;
+}
+
+html.high-contrast-mode .text-slate-400 {
+  color: #e2e8f0 !important;
+}
+
+html.high-contrast-mode .text-slate-500 {
+  color: #cbd5e1 !important;
+}
+
+html.reduced-motion-mode * {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+  scroll-behavior: auto !important;
+}
