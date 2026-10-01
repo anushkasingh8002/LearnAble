@@ -225,6 +225,13 @@ function TeacherDashboard() {
         await loadDoubts();
     }
 
+    async function handleLogout() {
+        await supabase.auth.signOut();
+        localStorage.removeItem("learnable_role");
+        localStorage.removeItem("learnable_logged_in");
+        window.location.href = "/login";
+    }
+
     async function uploadTeacherMaterial(
         e: React.FormEvent
     ) {
@@ -339,9 +346,18 @@ function TeacherDashboard() {
         <div className="min-h-screen bg-slate-950 text-white px-6 py-10">
             <div className="max-w-7xl mx-auto">
 
-                <h1 className="text-3xl font-bold">
-                    Teacher Dashboard
-                </h1>
+                <div className="flex items-center justify-between gap-4">
+                    <h1 className="text-3xl font-bold">
+                        Teacher Dashboard
+                    </h1>
+
+                    <button
+                        onClick={handleLogout}
+                        className="rounded-lg bg-red-500/20 px-4 py-2 text-red-400 font-medium hover:bg-red-500/30"
+                    >
+                        Logout
+                    </button>
+                </div>
 
                 <p className="text-slate-400 mt-2 mb-10">
                     Manage learning resources, review student content
