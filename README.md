@@ -2,14 +2,22 @@
 
 **AI-Powered Inclusive Learning Platform**
 
-LearnAble is an inclusive learning platform designed to make digital education more accessible, collaborative, and personalized for students and teachers.
-It combines AI assistance, accessible learning tools, peer-to-peer resource sharing, teacher moderation, interactive quizzes, and academic doubt support in one platform.
+LearnAble is an inclusive learning platform designed to make digital education more accessible, collaborative, and personalized for students and teachers. It combines AI assistance, accessible learning tools, peer-to-peer resource sharing, teacher moderation, interactive quizzes, and academic doubt support in one platform.
 
 ## 🚀 Live Demo
 
-**[Open LearnAble](https://learn-able-topaz.vercel.app/)**
+[**Open LearnAble**](https://learn-able-topaz.vercel.app/)
 
 > The source code repository is private. The deployed application is publicly accessible.
+
+## 🧪 Demo Access
+
+Built-in demo access is available directly on the login page for both:
+
+* 🎓 Student workflow
+* 👩‍🏫 Teacher workflow
+
+No separate account setup is required to explore the deployed application.
 
 ---
 
@@ -17,7 +25,7 @@ It combines AI assistance, accessible learning tools, peer-to-peer resource shar
 
 ### 👨‍🎓 Student Features
 
-* Student and teacher authentication
+* Student authentication and role-based access
 * Personalized student dashboard
 * Study material browsing and downloads
 * Student-to-student resource sharing
@@ -98,21 +106,22 @@ LearnAble Frontend (React + TypeScript)
 
 ## 🔐 Security & Access Control
 
-LearnAble implements role-based access and ownership-based permissions.
+LearnAble implements role-based access control and ownership-based permissions using Supabase Authentication, PostgreSQL Row Level Security (RLS), and private Storage.
 
 * Separate student and teacher roles
-* Authenticated access to application features
+* Role-based access to student and teacher workflows
+* PostgreSQL Row Level Security (RLS) policies for protected data
 * Students can manage their own uploaded resources
-* Teachers can review student submissions
+* Teachers can review and moderate student submissions
 * Only resource owners can delete their uploads
-* Private Supabase storage for study materials
-* AI API credentials are kept server-side rather than exposed in the frontend
+* Private Supabase Storage for study materials
+* AI API credentials are kept server-side through a Supabase Edge Function
 
 ---
 
 ## 📚 Core Modules
 
-| Module            | Purpose                                |
+| **Module**        | **Purpose**                            |
 | ----------------- | -------------------------------------- |
 | Authentication    | Student and teacher login              |
 | Student Dashboard | Personalized learning workspace        |
@@ -147,7 +156,7 @@ The platform combines:
 * Academic doubt resolution
 * Accessibility-oriented features
 
-This creates a more structured learning ecosystem for both students and educators.
+This creates a more structured learning environment for both students and educators.
 
 ---
 
@@ -169,6 +178,7 @@ Built as a full-stack academic project focused on AI-assisted and inclusive educ
 * Backend: Supabase
 * AI: Google Gemini via Supabase Edge Function
 * Deployment: Vercel
+* Demo access: Student and Teacher workflows available from the login page
 * Source repository: Private
 
 [🚀 Open LearnAble](https://learn-able-topaz.vercel.app/)
